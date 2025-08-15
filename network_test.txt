@@ -1,0 +1,45 @@
+My IP Address: [192.168.100.1]
+
+Ping Output:
+ping -c 4 google.com
+Pinging google.com [216.58.205.206] with 32 bytes of data:
+Reply from 216.58.205.206: bytes=32 time=37ms TTL=118
+Reply from 216.58.205.206: bytes=32 time=36ms TTL=118
+Reply from 216.58.205.206: bytes=32 time=37ms TTL=118
+Reply from 216.58.205.206: bytes=32 time=37ms TTL=118
+
+Ping statistics for 216.58.205.206:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 36ms, Maximum = 37ms, Average = 36m 
+ 
+
+
+
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3005ms
+rtt min/avg/max/mdev = 22.314/22.801/23.085/0.290 ms
+
+Domain Info:
+google.com
+Server:     127.0.0.53
+Address:    127.0.0.53#53
+
+Non-authoritative answer:
+Name:   google.com
+Address: 142.250.184.14
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
